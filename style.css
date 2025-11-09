@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #ff7300, #ff9e00);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero .logo {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero .tagline {
+  margin: 10px 0 30px;
+  font-size: 1.2rem;
+}
+
+.btn {
+  background: white;
+  color: #ff7300;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff9e00;
+  color: white;
+}
+
+/* About */
+.about {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.about h2 {
+  color: #ff7300;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* Testimonials */
+.testimonials {
+  background: #f9f9f9;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.testimonials h2 {
+  color: #ff7300;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  max-width: 280px;
+}
+
+.card p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+/* Social */
+.social {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.social h2 {
+  color: #ff7300;
+  margin-bottom: 20px;
+}
+
+.social-links a {
+  display: inline-block;
+  margin: 10px;
+  color: white;
+  background: #ff7300;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #ff9e00;
+}
+
+/* Footer */
+.footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}
